@@ -3,12 +3,12 @@
   padding: 0;
   box-sizing: border-box;
 }
-main{
+main {
   max-width: 800px;
   margin: auto;
 }
 img {
-  border-radius: 12px;
+  border-radius: 28px;
   margin: 20px 0;
   width: 100%;
   height: auto;
