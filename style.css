@@ -13,3 +13,12 @@ img {
   width: 100%;
   height: auto;
 }
+figcaption{
+  font-style: italic;
+  font-size: 14px;
+  color: black;
+  text-align: center;
+  margin-top: 24px; /*distancia da imagem*/
+  margin-bottom: 40px;/*distancia para o proximo texto*/
+
+}
