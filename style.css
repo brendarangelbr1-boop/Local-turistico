@@ -22,3 +22,10 @@ figcaption{
   margin-bottom: 40px;/*distancia para o proximo texto*/
 
 }
+.tag{
+  color: red;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-weight: 16px;
+}
+
